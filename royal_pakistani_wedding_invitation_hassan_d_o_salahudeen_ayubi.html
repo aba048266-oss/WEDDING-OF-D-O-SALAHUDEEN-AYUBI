@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Wedding Invitation | Hassan &amp; D/O Salahudeen Ayubi</title>
+
+  <!-- Google Fonts: Arabic Calligraphy, Royal Serif & Clean Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldRoyal: {
+              950: '#032217',
+              900: '#063B28',
+              800: '#0A4F36',
+              700: '#0F6847',
+            },
+            champagne: {
+              100: '#FBF6E6',
+              200: '#F3E5AB',
+              300: '#E6CE7D',
+              400: '#D4AF37',
+              500: '#AA8220',
+              600: '#826012',
+            },
+            ivoryPaper: '#FAF7F0',
+            softBeige: '#F2EBE0',
+            marigold: {
+              300: '#FCD34D',
+              400: '#FBBF24',
+              500: '#F59E0B',
+              600: '#D97706',
+            }
+          },
+          fontFamily: {
+            arabic: ['"Amiri"', 'serif'],
+            royal: ['"Cinzel Decorative"', 'serif'],
+            serifLuxury: ['"Cormorant Garamond"', 'serif'],
+            sansClean: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-glow': '0 0 35px rgba(212, 175, 55, 0.35)',
+            'gold-card': '0 20px 50px -12px rgba(6, 59, 40, 0.25), 0 0 0 1px rgba(212, 175, 55, 0.45)',
+            'royal-deep': '0 25px 60px -15px rgba(3, 34, 23, 0.75)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Mughal & Luxury Aesthetics */
+    :root {
+      --gold-primary: #D4AF37;
+      --gold-light: #F3E5AB;
+      --gold-dark: #AA8220;
+      --emerald-deep: #063B28;
+      --emerald-dark: #032217;
+      --ivory: #FAF7F0;
+      --beige: #F2EBE0;
+    }
+
+    body {
+      background-color: var(--ivory);
+      color: #1B2E26;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Repeating Subtle Islamic Geometric Girih Pattern */
+    .bg-islamic-ivory {
+      background-color: #FAF7F0;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='0.75' stroke-opacity='0.18'%3E%3Cpath d='M40 0L49.5 30.5L80 40L49.5 49.5L40 80L30.5 49.5L0 40L30.5 30.5Z'/%3E%3Crect x='14' y='14' width='52' height='52' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .bg-islamic-emerald {
+      background-color: #063B28;
+      background-image: url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='0.8' stroke-opacity='0.14'%3E%3Cpolygon points='48,4 58,38 92,48 58,58 48,92 38,58 4,48 38,38'/%3E%3Cpolygon points='48,16 70,26 80,48 70,70 48,80 26,70 16,48 26,26'/%3E%3Ccircle cx='48' cy='48' r='16'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Metallic Gold Shimmer Text */
+    .text-gold-foil {
+      background: linear-gradient(135deg, #AA8220 0%, #F3E5AB 28%, #D4AF37 52%, #FFF3C4 76%, #AA8220 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: goldShine 6s linear infinite;
+    }
+
+    .text-gold-foil-dark {
+      background: linear-gradient(135deg, #7B580C 0%, #C69C2B 30%, #8E6914 55%, #D4AF37 80%, #6D4C08 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: goldShine 7s linear infinite;
+    }
+
+    @keyframes goldShine {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* Royal Gate / Envelope Entrance Overlay */
+    #royal-gate-overlay {
+      transition: opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1), visibility 1.1s ease;
+    }
+
+    #royal-gate-overlay.opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .gate-door-left,
+    .gate-door-right {
+      transition: transform 1.25s cubic-bezier(0.65, 0, 0.35, 1);
+    }
+
+    #royal-gate-overlay.opened .gate-door-left {
+      transform: translateX(-100%);
+    }
+
+    #royal-gate-overlay.opened .gate-door-right {
+      transform: translateX(100%);
+    }
+
+    .gate-seal {
+      transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s ease;
+    }
+
+    #royal-gate-overlay.opened .gate-seal {
+      transform: scale(1.35) rotate(12deg);
+      opacity: 0;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Gentle Floating Animation for Ornaments */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-9px) rotate(1.5deg); }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    @keyframes swayGentle {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+    }
+
+    .animate-sway {
+      transform-origin: top center;
+      animation: swayGentle 4.5s ease-in-out infinite;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .animate-spin-slow {
+      animation: spinSlow 28s linear infinite;
+    }
+
+    /* Ornate Mughal Arch Card Frame */
+    .mughal-arch-border {
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      box-shadow: inset 0 0 0 6px rgba(212, 175, 55, 0.12), 0 24px 60px rgba(3, 34, 23, 0.45);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #032217;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #AA8220, #D4AF37);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-champagne-400 selection:text-emeraldRoyal-950">
+
+  <!-- Particle & Rose Petal Canvas Layer (Fixed across viewport, non-blocking) -->
+  <canvas id="petal-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-40"></canvas>
+
+  <!-- ===================================================================== -->
+  <!-- 1. ROYAL MUGHAL GATE / ENVELOPE ENTRANCE OVERLAY                       -->
+  <!-- ===================================================================== -->
+  <div id="royal-gate-overlay" class="fixed inset-0 z-50 flex items-center justify-center overflow-hidden">
+    <!-- Left Velvet Emerald Door -->
+    <div class="gate-door-left absolute inset-y-0 left-0 w-1/2 bg-islamic-emerald border-r-2 border-champagne-400/70 shadow-2xl flex items-center justify-end pr-4 sm:pr-10">
+      <div class="hidden sm:block w-64 h-96 border border-champagne-400/30 rounded-t-full opacity-40"></div>
+    </div>
+
+    <!-- Right Velvet Emerald Door -->
+    <div class="gate-door-right absolute inset-y-0 right-0 w-1/2 bg-islamic-emerald border-l-2 border-champagne-400/70 shadow-2xl flex items-center justify-start pl-4 sm:pl-10">
+      <div class="hidden sm:block w-64 h-96 border border-champagne-400/30 rounded-t-full opacity-40"></div>
+    </div>
+
+    <!-- Center Royal Seal & Invitation Trigger Card -->
+    <div class="gate-seal relative z-10 max-w-md w-[90%] mx-auto text-center px-6 py-10 sm:py-12 rounded-3xl bg-emeraldRoyal-950/95 border-2 border-champagne-400/80 shadow-royal-deep backdrop-blur-md">
+      <!-- Corner Gold Filigree Accents -->
+      <svg class="w-10 h-10 text-champagne-400 absolute top-3 left-3 opacity-85" viewBox="0 0 40 40" fill="none">
+        <path d="M2 38V14C2 7.37258 7.37258 2 14 2H38" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M7 33V16C7 11.0294 11.0294 7 16 7H33" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 2"/>
+        <circle cx="13" cy="13" r="2.5" fill="currentColor"/>
+      </svg>
+      <svg class="w-10 h-10 text-champagne-400 absolute top-3 right-3 rotate-90 opacity-85" viewBox="0 0 40 40" fill="none">
+        <path d="M2 38V14C2 7.37258 7.37258 2 14 2H38" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M7 33V16C7 11.0294 11.0294 7 16 7H33" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 2"/>
+        <circle cx="13" cy="13" r="2.5" fill="currentColor"/>
+      </svg>
+      <svg class="w-10 h-10 text-champagne-400 absolute bottom-3 left-3 -rotate-90 opacity-85" viewBox="0 0 40 40" fill="none">
+        <path d="M2 38V14C2 7.37258 7.37258 2 14 2H38" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M7 33V16C7 11.0294 11.0294 7 16 7H33" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 2"/>
+        <circle cx="13" cy="13" r="2.5" fill="currentColor"/>
+      </svg>
+      <svg class="w-10 h-10 text-champagne-400 absolute bottom-3 right-3 rotate-180 opacity-85" viewBox="0 0 40 40" fill="none">
+        <path d="M2 38V14C2 7.37258 7.37258 2 14 2H38" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M7 33V16C7 11.0294 11.0294 7 16 7H33" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 2"/>
+        <circle cx="13" cy="13" r="2.5" fill="currentColor"/>
+      </svg>
+
+      <!-- Bismillah Arabic Calligraphy -->
+      <p class="font-arabic text-2xl sm:text-3xl text-champagne-200 mb-2 tracking-wide" dir="rtl">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+      </p>
+      <p class="text-[11px] uppercase tracking-[0.28em] text-champagne-300/80 mb-6">
+        Royal Wedding Invitation
+      </p>
+
+      <!-- Ornate Wax / Gold Crest Emblem -->
+      <div class="relative w-24 h-24 mx-auto mb-6 flex items-center justify-center">
+        <svg class="absolute inset-0 w-full h-full text-champagne-400 animate-spin-slow" viewBox="0 0 100 100" fill="none">
+          <polygon points="50,3 61,15 78,12 82,28 96,37 89,52 96,67 82,76 78,92 61,89 50,98 39,89 22,92 18,76 4,67 11,52 4,37 18,28 22,12 39,15" stroke="currentColor" stroke-width="1.2" fill="rgba(212,175,55,0.08)"/>
+          <circle cx="50" cy="50" r="34" stroke="currentColor" stroke-width="0.9" stroke-dasharray="3 3"/>
+        </svg>
+        <div class="relative z-10 w-16 h-16 rounded-full bg-gradient-to-br from-champagne-300 via-champagne-400 to-champagne-600 flex items-center justify-center shadow-gold-glow text-emeraldRoyal-950 font-royal font-bold text-xl">
+          H&amp;S
+        </div>
+      </div>
+
+      <h2 class="font-royal text-2xl sm:text-3xl text-gold-foil font-bold tracking-wider mb-1">
+        HASSAN
+      </h2>
+      <p class="font-serifLuxury italic text-champagne-200 text-lg mb-1">&amp;</p>
+      <h2 class="font-royal text-xl sm:text-2xl text-gold-foil font-bold tracking-wider mb-6">
+        D/O SALAHUDEEN AYUBI
+      </h2>
+
+      <p class="font-serifLuxury text-champagne-100/85 text-base sm:text-lg mb-7 px-2">
+        Together with their families, request the honor of your gracious presence
+      </p>
+
+      <!-- Primary Interactive Open Invitation Button -->
+      <button
+        id="open-invitation-btn"
+        type="button"
+        class="group relative inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-gradient-to-r from-champagne-500 via-champagne-300 to-champagne-500 text-emeraldRoyal-950 font-semibold text-xs sm:text-sm tracking-[0.2em] uppercase shadow-gold-glow hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer"
+      >
+        <span>OPEN WEDDING INVITATION</span>
+        <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+        </svg>
+      </button>
+
+      <p class="mt-4 text-[11px] text-champagne-300/70 tracking-wider">
+        Tap to unfold the royal invitation &amp; wedding melody
+      </p>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING AUDIO & WHATSAPP QUICK CONTROLS                              -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-5 right-5 z-30 flex flex-col gap-3">
+    <!-- WhatsApp Quick Share Floating Button -->
+    <a
+      id="floating-whatsapp-btn"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Share Invitation on WhatsApp"
+      title="Share Invitation on WhatsApp"
+      class="w-12 h-12 rounded-full bg-[#1E8E5A] text-white border border-champagne-300/70 shadow-lg flex items-center justify-center hover:scale-110 active:scale-95 transition-transform duration-300"
+    >
+      <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.477 1.332 4.992L2 22l5.188-1.359a9.927 9.927 0 004.843 1.266h.004c5.515 0 9.969-4.453 9.969-9.969 0-2.664-1.037-5.168-2.922-7.053A9.905 9.905 0 0012.031 2zm5.822 14.273c-.246.691-1.434 1.32-1.984 1.402-.508.074-1.148.105-1.852-.117-.43-.137-.98-.32-1.688-.625-2.973-1.285-4.914-4.277-5.063-4.477-.148-.199-1.211-1.609-1.211-3.07 0-1.461.766-2.18 1.039-2.477.273-.297.594-.371.793-.371.199 0 .398.004.57.012.184.008.43-.07.672.512.246.594.84 2.051.914 2.199.074.148.125.32.023.52-.102.199-.152.32-.301.496-.148.176-.313.391-.445.523-.148.148-.305.309-.133.605.176.297.777 1.281 1.668 2.074 1.148 1.023 2.113 1.34 2.41 1.488.297.148.473.125.648-.074.176-.199.746-.867.945-1.164.199-.297.398-.246.672-.148.273.098 1.734.816 2.031.965.297.148.496.223.57.348.074.125.074.719-.172 1.41z"/>
+      </svg>
+    </a>
+
+    <!-- Music Mute / Unmute Floating Button -->
+    <button
+      id="music-toggle-btn"
+      type="button"
+      aria-label="Toggle Background Wedding Music"
+      title="Mute / Unmute Wedding Melody"
+      class="w-12 h-12 rounded-full bg-emeraldRoyal-900 text-champagne-300 border-2 border-champagne-400 shadow-gold-glow flex items-center justify-center hover:scale-110 active:scale-95 transition-transform duration-300 cursor-pointer"
+    >
+      <!-- Playing Equalizer / Speaker Icon -->
+      <svg id="icon-music-on" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+      </svg>
+      <!-- Muted Icon -->
+      <svg id="icon-music-off" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.531V19.94a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.506-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.395C2.806 8.757 3.63 8.25 4.51 8.25H6.75z" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION BAR (MINIMAL ROYAL STICKY HEADER)                      -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-20 bg-emeraldRoyal-950/90 backdrop-blur-md border-b border-champagne-400/30 text-champagne-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-full border border-champagne-400 flex items-center justify-center font-royal text-xs text-champagne-300 group-hover:bg-champagne-400 group-hover:text-emeraldRoyal-950 transition-colors">
+          H&amp;S
+        </span>
+        <span class="font-serifLuxury tracking-widest text-sm sm:text-base text-champagne-200 uppercase">
+          Royal Nikah &amp; Wedding
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.2em] text-champagne-200/85">
+        <a href="#countdown" class="hover:text-champagne-400 transition-colors">Countdown</a>
+        <a href="#events" class="hover:text-champagne-400 transition-colors">Ceremonies</a>
+        <a href="#gallery" class="hover:text-champagne-400 transition-colors">Royal Gallery</a>
+        <a href="#rsvp" class="px-4 py-2 rounded-full border border-champagne-400/70 text-champagne-300 hover:bg-champagne-400 hover:text-emeraldRoyal-950 transition-all">
+          RSVP
+        </a>
+      </nav>
+
+      <a href="#rsvp" class="md:hidden px-3.5 py-1.5 rounded-full border border-champagne-400/70 text-[11px] uppercase tracking-widest text-champagne-300">
+        RSVP
+      </a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION (ROYAL MUGHAL JHAROKHA ARCH & CALLIGRAPHY)            -->
+  <!-- ===================================================================== -->
+  <section id="hero" class="relative min-h-screen bg-islamic-emerald text-ivoryPaper flex items-center justify-center py-14 sm:py-20 px-4 overflow-hidden">
+    <!-- Ambient Radial Spotlight Glow -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.16)_0%,rgba(3,34,23,0.92)_72%)] pointer-events-none"></div>
+
+    <!-- Top Hanging Mughal Lanterns SVG Decoration -->
+    <div class="hidden lg:flex justify-between w-full max-w-6xl absolute top-0 left-1/2 -translate-x-1/2 px-10 pointer-events-none">
+      <svg class="w-16 h-44 text-champagne-400/80 animate-sway" viewBox="0 0 64 180" fill="none">
+        <line x1="32" y1="0" x2="32" y2="55" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M22 65 L32 52 L42 65 L48 85 L42 125 L32 142 L22 125 L16 85 Z" stroke="currentColor" stroke-width="1.4" fill="rgba(212,175,55,0.12)"/>
+        <circle cx="32" cy="95" r="7" fill="#F3E5AB" fill-opacity="0.7"/>
+        <line x1="32" y1="142" x2="32" y2="165" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="32" cy="168" r="3" fill="currentColor"/>
+      </svg>
+      <svg class="w-16 h-44 text-champagne-400/80 animate-sway" style="animation-delay: 1.4s;" viewBox="0 0 64 180" fill="none">
+        <line x1="32" y1="0" x2="32" y2="55" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M22 65 L32 52 L42 65 L48 85 L42 125 L32 142 L22 125 L16 85 Z" stroke="currentColor" stroke-width="1.4" fill="rgba(212,175,55,0.12)"/>
+        <circle cx="32" cy="95" r="7" fill="#F3E5AB" fill-opacity="0.7"/>
+        <line x1="32" y1="142" x2="32" y2="165" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="32" cy="168" r="3" fill="currentColor"/>
+      </svg>
+    </div>
+
+    <!-- Main Mughal Arch Invitation Card Frame -->
+    <div class="relative z-10 max-w-3xl w-full mx-auto">
+      <div class="relative bg-emeraldRoyal-950/85 backdrop-blur-md rounded-t-[140px] sm:rounded-t-[220px] rounded-b-3xl mughal-arch-border px-6 sm:px-14 pt-16 sm:pt-24 pb-12 sm:pb-16 text-center">
+
+        <!-- Top Crown Finial Ornament (Kalash / Mughal Dome Crest) -->
+        <div class="w-24 sm:w-32 mx-auto -mt-20 sm:-mt-28 mb-4 animate-float-slow">
+          <svg viewBox="0 0 120 90" fill="none" class="w-full h-auto text-champagne-400 drop-shadow-[0_0_12px_rgba(212,175,55,0.5)]">
+            <path d="M60 4 L64 20 L60 26 L56 20 Z" fill="currentColor"/>
+            <circle cx="60" cy="33" r="6" stroke="currentColor" stroke-width="1.5" fill="#063B28"/>
+            <path d="M20 78 C20 52, 42 46, 60 39 C78 46, 100 52, 100 78 Z" stroke="currentColor" stroke-width="1.6" fill="rgba(212,175,55,0.12)"/>
+            <path d="M35 78 C35 60, 48 54, 60 48 C72 54, 85 60, 85 78" stroke="currentColor" stroke-width="1"/>
+            <line x1="12" y1="80" x2="108" y2="80" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+
+        <!-- Bismillah Calligraphy -->
+        <p class="font-arabic text-3xl sm:text-4xl md:text-5xl text-champagne-200 leading-relaxed mb-2 drop-shadow" dir="rtl">
+          بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+        </p>
+        <p class="font-serifLuxury italic text-base sm:text-lg text-champagne-300 tracking-wide mb-6">
+          Bismillah-ir-Rahman-ir-Raheem
+        </p>
+
+        <!-- Delicate Gold Floral Divider -->
+        <div class="flex items-center justify-center gap-3 mb-7">
+          <span class="h-[1px] w-14 sm:w-24 bg-gradient-to-r from-transparent to-champagne-400"></span>
+          <svg class="w-6 h-6 text-champagne-400" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+          </svg>
+          <span class="h-[1px] w-14 sm:w-24 bg-gradient-to-l from-transparent to-champagne-400"></span>
+        </div>
+
+        <!-- Blessing & Invitation Copy -->
+        <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-champagne-300/90 font-medium mb-2">
+          With the blessings of Allah Almighty
+        </p>
+        <p class="font-serifLuxury text-lg sm:text-2xl text-ivoryPaper/90 italic mb-8">
+          You are cordially invited to celebrate the wedding of
+        </p>
+
+        <!-- Couple Royal Names -->
+        <div class="my-6 py-4 px-2 relative">
+          <h1 class="font-royal text-4xl sm:text-6xl md:text-7xl font-bold text-gold-foil tracking-wider leading-tight">
+            HASSAN
+          </h1>
+
+          <!-- Ornamental Ampersand Medallion -->
+          <div class="my-4 flex items-center justify-center gap-4">
+            <span class="h-[1px] w-12 sm:w-20 bg-champagne-400/50"></span>
+            <span class="w-11 h-11 rounded-full border border-champagne-400/80 bg-emeraldRoyal-900/90 flex items-center justify-center font-serifLuxury italic text-2xl text-champagne-300 shadow-gold-glow">
+              &amp;
+            </span>
+            <span class="h-[1px] w-12 sm:w-20 bg-champagne-400/50"></span>
+          </div>
+
+          <h2 class="font-royal text-2xl sm:text-4xl md:text-5xl font-bold text-gold-foil tracking-wider leading-snug">
+            D/O SALAHUDEEN AYUBI
+          </h2>
+        </div>
+
+        <!-- Wedding Dates Summary Pill -->
+        <div class="mt-8 inline-flex flex-wrap items-center justify-center gap-3 sm:gap-5 px-6 py-3 rounded-full bg-emeraldRoyal-900/90 border border-champagne-400/50 text-xs sm:text-sm tracking-[0.18em] uppercase text-champagne-200">
+          <span>24 &amp; 25 December 2026</span>
+          <span class="text-champagne-400">•</span>
+          <span>Faisalabad, Pakistan</span>
+        </div>
+
+        <!-- Bottom Action Links -->
+        <div class="mt-9 flex flex-wrap items-center justify-center gap-4">
+          <a
+            href="#events"
+            class="px-7 py-3.5 rounded-full bg-gradient-to-r from-champagne-500 via-champagne-300 to-champagne-500 text-emeraldRoyal-950 font-semibold text-xs uppercase tracking-[0.2em] shadow-gold-glow hover:scale-105 transition-transform"
+          >
+            View Ceremonies
+          </a>
+          <a
+            href="#rsvp"
+            class="px-7 py-3.5 rounded-full border border-champagne-400/80 text-champagne-200 hover:bg-champagne-400/15 font-medium text-xs uppercase tracking-[0.2em] transition-colors"
+          >
+            Confirm RSVP
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. LIVE ANIMATED COUNTDOWN TIMER SECTION                              -->
+  <!-- ===================================================================== -->
+  <section id="countdown" class="relative py-16 sm:py-24 px-4 bg-islamic-ivory border-y border-champagne-400/40">
+    <div class="max-w-5xl mx-auto text-center reveal-up">
+      <p class="text-xs uppercase tracking-[0.3em] text-champagne-600 font-semibold mb-2">
+        Counting Every Blessed Moment
+      </p>
+      <h2 class="font-royal text-2xl sm:text-4xl text-emeraldRoyal-900 font-bold mb-3">
+        The Royal Celebration Begins In
+      </h2>
+      <p class="font-serifLuxury italic text-lg sm:text-xl text-emeraldRoyal-800/80 mb-10">
+        Thursday, 24th December 2026 • 8:00 PM
+      </p>
+
+      <!-- 4 Ornate Gold-Bordered Medallion Counters -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-7 max-w-3xl mx-auto">
+        <!-- Days -->
+        <div class="relative rounded-2xl bg-white/90 border-2 border-champagne-400/70 p-5 sm:p-7 shadow-gold-card flex flex-col items-center justify-center">
+          <div class="w-8 h-1 bg-gradient-to-r from-transparent via-champagne-400 to-transparent mb-3"></div>
+          <span id="cd-days" class="font-royal text-3xl sm:text-5xl font-bold text-emeraldRoyal-900 tabular-nums">00</span>
+          <span class="mt-2 text-[11px] sm:text-xs uppercase tracking-[0.25em] text-champagne-600 font-semibold">Days</span>
+        </div>
+
+        <!-- Hours -->
+        <div class="relative rounded-2xl bg-white/90 border-2 border-champagne-400/70 p-5 sm:p-7 shadow-gold-card flex flex-col items-center justify-center">
+          <div class="w-8 h-1 bg-gradient-to-r from-transparent via-champagne-400 to-transparent mb-3"></div>
+          <span id="cd-hours" class="font-royal text-3xl sm:text-5xl font-bold text-emeraldRoyal-900 tabular-nums">00</span>
+          <span class="mt-2 text-[11px] sm:text-xs uppercase tracking-[0.25em] text-champagne-600 font-semibold">Hours</span>
+        </div>
+
+        <!-- Minutes -->
+        <div class="relative rounded-2xl bg-white/90 border-2 border-champagne-400/70 p-5 sm:p-7 shadow-gold-card flex flex-col items-center justify-center">
+          <div class="w-8 h-1 bg-gradient-to-r from-transparent via-champagne-400 to-transparent mb-3"></div>
+          <span id="cd-minutes" class="font-royal text-3xl sm:text-5xl font-bold text-emeraldRoyal-900 tabular-nums">00</span>
+          <span class="mt-2 text-[11px] sm:text-xs uppercase tracking-[0.25em] text-champagne-600 font-semibold">Minutes</span>
+        </div>
+
+        <!-- Seconds -->
+        <div class="relative rounded-2xl bg-white/90 border-2 border-champagne-400/70 p-5 sm:p-7 shadow-gold-card flex flex-col items-center justify-center">
+          <div class="w-8 h-1 bg-gradient-to-r from-transparent via-champagne-400 to-transparent mb-3"></div>
+          <span id="cd-seconds" class="font-royal text-3xl sm:text-5xl font-bold text-emeraldRoyal-900 tabular-nums">00</span>
+          <span class="mt-2 text-[11px] sm:text-xs uppercase tracking-[0.25em] text-champagne-600 font-semibold">Seconds</span>
+        </div>
+      </div>
+
+      <p id="countdown-status" class="mt-6 font-serifLuxury italic text-base text-emeraldRoyal-800/80"></p>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. WEDDING EVENTS SECTION (MEHNDI & BARAT LUXURY CARDS)               -->
+  <!-- ===================================================================== -->
+  <section id="events" class="relative py-20 sm:py-28 px-4 bg-softBeige overflow-hidden">
+    <div class="max-w-6xl mx-auto">
+      <!-- Section Heading -->
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal-up">
+        <p class="text-xs uppercase tracking-[0.3em] text-champagne-600 font-semibold mb-2">
+          Insha'Allah • Royal Itinerary
+        </p>
+        <h2 class="font-royal text-3xl sm:text-5xl text-emeraldRoyal-900 font-bold mb-4">
+          Wedding Celebrations
+        </h2>
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <span class="h-[1px] w-16 bg-champagne-500/60"></span>
+          <span class="text-champagne-500 text-lg">❖</span>
+          <span class="h-[1px] w-16 bg-champagne-500/60"></span>
+        </div>
+        <p class="font-serifLuxury text-lg sm:text-xl text-emeraldRoyal-800/85">
+          We warmly invite you and your family to grace both auspicious occasions with your presence and prayers.
+        </p>
+      </div>
+
+      <!-- Two Distinct Luxury Event Cards Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-stretch">
+
+        <!-- =============================================================== -->
+        <!-- EVENT 01 — MEHNDI CEREMONY CARD (MARIGOLD & FESTIVE EMERALD)    -->
+        <!-- =============================================================== -->
+        <article class="reveal-up relative rounded-3xl overflow-hidden border-2 border-marigold-500/80 bg-gradient-to-b from-[#FFFDF5] via-[#FFF8E6] to-[#F7EED6] shadow-gold-card flex flex-col justify-between">
+          <!-- Top Festive Marigold Garland (Genda Phool) SVG Banner -->
+          <div class="relative w-full bg-gradient-to-r from-emeraldRoyal-900 via-emeraldRoyal-800 to-emeraldRoyal-900 pt-4 pb-6 px-4 text-center border-b-2 border-marigold-400">
+            <span class="inline-block px-4 py-1 rounded-full bg-marigold-400/20 border border-marigold-300/60 text-marigold-200 text-[11px] uppercase tracking-[0.28em] font-semibold">
+              Event 01 — Festive Night
+            </span>
+
+            <!-- Hanging Marigold Flowers SVG Garland -->
+            <svg class="w-full h-12 mt-2" viewBox="0 0 480 48" preserveAspectRatio="none" fill="none">
+              <path d="M0 4 Q60 36 120 4 Q180 36 240 4 Q300 36 360 4 Q420 36 480 4" stroke="#FBBF24" stroke-width="2" fill="none"/>
+              <!-- Marigold Blossoms -->
+              <circle cx="60" cy="20" r="8" fill="#F59E0B"/>
+              <circle cx="60" cy="20" r="4" fill="#FDE68A"/>
+              <circle cx="180" cy="20" r="8" fill="#D97706"/>
+              <circle cx="180" cy="20" r="4" fill="#FCD34D"/>
+              <circle cx="300" cy="20" r="8" fill="#F59E0B"/>
+              <circle cx="300" cy="20" r="4" fill="#FDE68A"/>
+              <circle cx="420" cy="20" r="8" fill="#D97706"/>
+              <circle cx="420" cy="20" r="4" fill="#FCD34D"/>
+              <!-- Hanging Tassels -->
+              <line x1="60" y1="28" x2="60" y2="42" stroke="#FBBF24" stroke-width="1.5"/>
+              <circle cx="60" cy="44" r="3" fill="#10B981"/>
+              <line x1="180" y1="28" x2="180" y2="42" stroke="#FBBF24" stroke-width="1.5"/>
+              <circle cx="180" cy="44" r="3" fill="#10B981"/>
+              <line x1="300" y1="28" x2="300" y2="42" stroke="#FBBF24" stroke-width="1.5"/>
+              <circle cx="300" cy="44" r="3" fill="#10B981"/>
+              <line x1="420" y1="28" x2="420" y2="42" stroke="#FBBF24" stroke-width="1.5"/>
+              <circle cx="420" cy="44" r="3" fill="#10B981"/>
+            </svg>
+          </div>
+
+          <!-- Card Content -->
+          <div class="p-7 sm:p-10 text-center flex-1 flex flex-col justify-between">
+            <div>
+              <!-- Henna / Mandala Floral Emblem -->
+              <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-marigold-400/20 border border-marigold-500/60 flex items-center justify-center text-3xl shadow-sm">
+                🌿
+              </div>
+
+              <h3 class="font-royal text-2xl sm:text-3xl font-bold text-emeraldRoyal-900 tracking-wide mb-2">
+                🌿 MEHNDI CEREMONY
+              </h3>
+              <p class="font-serifLuxury italic text-lg text-marigold-600 mb-6">
+                An Evening of Henna, Marigolds, Dholki &amp; Joyous Traditions
+              </p>
+
+              <!-- Details Box -->
+              <div class="space-y-4 bg-white/80 rounded-2xl p-5 sm:p-6 border border-marigold-400/50 text-left">
+                <div class="flex items-start gap-3.5">
+                  <span class="w-9 h-9 rounded-xl bg-marigold-400/20 text-marigold-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-emeraldRoyal-700/70 font-semibold">Date</p>
+                    <p class="font-serifLuxury text-xl font-bold text-emeraldRoyal-950">24 December 2026</p>
+                  </div>
+                </div>
+
+                <div class="h-[1px] bg-marigold-400/30"></div>
+
+                <div class="flex items-start gap-3.5">
+                  <span class="w-9 h-9 rounded-xl bg-marigold-400/20 text-marigold-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-emeraldRoyal-700/70 font-semibold">Time</p>
+                    <p class="font-serifLuxury text-xl font-bold text-emeraldRoyal-950">8:00 PM Onwards</p>
+                  </div>
+                </div>
+
+                <div class="h-[1px] bg-marigold-400/30"></div>
+
+                <div class="flex items-start gap-3.5">
+                  <span class="w-9 h-9 rounded-xl bg-marigold-400/20 text-marigold-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-emeraldRoyal-700/70 font-semibold">Venue</p>
+                    <p class="font-serifLuxury text-xl font-bold text-emeraldRoyal-950">Mansorabad Main Bazar, Street 11</p>
+                    <p class="text-xs text-emeraldRoyal-700/80 mt-0.5">Faisalabad</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Google Maps Navigation Button for Mehndi -->
+            <div class="mt-8">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Mansorabad+Main+Bazar+Street+11+Faisalabad"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full bg-gradient-to-r from-emeraldRoyal-900 via-emeraldRoyal-800 to-emeraldRoyal-900 text-marigold-200 border border-marigold-400/70 font-semibold text-xs uppercase tracking-[0.22em] shadow-md hover:shadow-gold-glow hover:scale-[1.02] active:scale-98 transition-all"
+              >
+                <svg class="w-4 h-4 text-marigold-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                </svg>
+                <span>MEHNDI LOCATION</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- =============================================================== -->
+        <!-- EVENT 02 — BARAT CEREMONY CARD (ROYAL MUGHAL PALACE GRANDEUR)   -->
+        <!-- =============================================================== -->
+        <article class="reveal-up relative rounded-3xl overflow-hidden border-2 border-champagne-400 bg-islamic-emerald text-ivoryPaper shadow-royal-deep flex flex-col justify-between" style="transition-delay: 140ms;">
+          <!-- Ambient Chandelier Glow -->
+          <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(243,229,171,0.22)_0%,transparent_65%)] pointer-events-none"></div>
+
+          <!-- Top Palace Arch Header -->
+          <div class="relative pt-5 pb-6 px-4 text-center border-b border-champagne-400/40">
+            <span class="inline-block px-4 py-1 rounded-full bg-champagne-400/15 border border-champagne-400/60 text-champagne-200 text-[11px] uppercase tracking-[0.28em] font-semibold">
+              Event 02 — Royal Grandeur
+            </span>
+
+            <!-- Royal Mughal Chandelier & Scalloped Arch SVG -->
+            <svg class="w-44 h-12 mx-auto mt-2 text-champagne-300" viewBox="0 0 180 48" fill="none">
+              <path d="M10 44 C40 44, 55 12, 90 12 C125 12, 140 44, 170 44" stroke="currentColor" stroke-width="1.3"/>
+              <line x1="90" y1="0" x2="90" y2="24" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M72 26 Q90 36 108 26" stroke="currentColor" stroke-width="1.3"/>
+              <circle cx="72" cy="29" r="2.5" fill="#F3E5AB"/>
+              <circle cx="90" cy="33" r="3" fill="#F3E5AB"/>
+              <circle cx="108" cy="29" r="2.5" fill="#F3E5AB"/>
+            </svg>
+          </div>
+
+          <!-- Card Content -->
+          <div class="relative z-10 p-7 sm:p-10 text-center flex-1 flex flex-col justify-between">
+            <div>
+              <!-- Royal Crown / Palace Crest -->
+              <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-champagne-400/15 border border-champagne-400/70 flex items-center justify-center shadow-gold-glow">
+                <svg class="w-8 h-8 text-champagne-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 18h18M4 15l2-9 6 5 6-5 2 9H4z"/>
+                  <circle cx="6" cy="5" r="1" fill="currentColor"/>
+                  <circle cx="12" cy="3" r="1" fill="currentColor"/>
+                  <circle cx="18" cy="5" r="1" fill="currentColor"/>
+                </svg>
+              </div>
+
+              <h3 class="font-royal text-2xl sm:text-3xl font-bold text-gold-foil tracking-wide mb-2">
+                BARAT CEREMONY
+              </h3>
+              <p class="font-serifLuxury italic text-lg text-champagne-200/90 mb-6">
+                A Majestic Royal Procession &amp; Grand Wedding Reception
+              </p>
+
+              <!-- Details Box -->
+              <div class="space-y-4 bg-emeraldRoyal-950/75 backdrop-blur-sm rounded-2xl p-5 sm:p-6 border border-champagne-400/45 text-left">
+                <div class="flex items-start gap-3.5">
+                  <span class="w-9 h-9 rounded-xl bg-champagne-400/15 text-champagne-300 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-champagne-300/75 font-semibold">Date</p>
+                    <p class="font-serifLuxury text-xl font-bold text-ivoryPaper">25 December 2026</p>
+                  </div>
+                </div>
+
+                <div class="h-[1px] bg-champagne-400/25"></div>
+
+                <div class="flex items-start gap-3.5">
+                  <span class="w-9 h-9 rounded-xl bg-champagne-400/15 text-champagne-300 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-champagne-300/75 font-semibold">Time</p>
+                    <p class="font-serifLuxury text-xl font-bold text-ivoryPaper">8:00 PM Sharp</p>
+                  </div>
+                </div>
+
+                <div class="h-[1px] bg-champagne-400/25"></div>
+
+                <div class="flex items-start gap-3.5">
+                  <span class="w-9 h-9 rounded-xl bg-champagne-400/15 text-champagne-300 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-champagne-300/75 font-semibold">Venue</p>
+                    <p class="font-serifLuxury text-xl font-bold text-ivoryPaper">Shahdin Palace, Sumundri Road</p>
+                    <p class="text-xs text-champagne-200/80 mt-0.5">Faisalabad</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Google Maps Navigation Button for Barat -->
+            <div class="mt-8">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Shahdin+Palace+Samundri+Road+Faisalabad"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full bg-gradient-to-r from-champagne-500 via-champagne-300 to-champagne-500 text-emeraldRoyal-950 font-semibold text-xs uppercase tracking-[0.22em] shadow-gold-glow hover:scale-[1.02] active:scale-98 transition-all"
+              >
+                <svg class="w-4 h-4 text-emeraldRoyal-950" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                </svg>
+                <span>BARAT LOCATION</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. ROYAL WEDDING GALLERY (MUGHAL ARCH VIGNETTES)                      -->
+  <!-- ===================================================================== -->
+  <section id="gallery" class="py-20 sm:py-28 px-4 bg-islamic-ivory border-t border-champagne-400/35">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal-up">
+        <p class="text-xs uppercase tracking-[0.3em] text-champagne-600 font-semibold mb-2">
+          Timeless Heritage &amp; Aesthetics
+        </p>
+        <h2 class="font-royal text-3xl sm:text-4xl text-emeraldRoyal-900 font-bold mb-3">
+          Royal Wedding Vignettes
+        </h2>
+        <p class="font-serifLuxury italic text-lg sm:text-xl text-emeraldRoyal-800/80">
+          Glimpses of our cherished Pakistani traditions, Mughal artistry, and sacred vows.
+        </p>
+      </div>
+
+      <!-- 4 Mughal-Framed Artistic Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Vignette 1 -->
+        <div class="reveal-up group rounded-t-full rounded-b-2xl p-3 bg-white border border-champagne-400/60 shadow-gold-card hover:-translate-y-1.5 transition-all duration-300">
+          <div class="rounded-t-full rounded-b-xl overflow-hidden aspect-[4/5] bg-gradient-to-b from-emeraldRoyal-900 to-emeraldRoyal-950 relative flex flex-col items-center justify-center p-6 text-center">
+            <svg class="w-28 h-28 text-champagne-300 mb-4 group-hover:scale-105 transition-transform duration-500" viewBox="0 0 120 120" fill="none">
+              <circle cx="60" cy="60" r="46" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 3"/>
+              <circle cx="60" cy="60" r="32" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M60 18 L66 48 L96 60 L66 72 L60 102 L54 72 L24 60 L54 48 Z" stroke="currentColor" stroke-width="1.2" fill="rgba(212,175,55,0.14)"/>
+              <circle cx="60" cy="60" r="8" fill="#F3E5AB"/>
+            </svg>
+            <h3 class="font-royal text-base text-champagne-200 tracking-wider">Sacred Nikah</h3>
+            <p class="font-serifLuxury italic text-sm text-champagne-100/75 mt-1">Bound by Faith &amp; Sunnah</p>
+          </div>
+        </div>
+
+        <!-- Vignette 2 -->
+        <div class="reveal-up group rounded-t-full rounded-b-2xl p-3 bg-white border border-champagne-400/60 shadow-gold-card hover:-translate-y-1.5 transition-all duration-300" style="transition-delay: 80ms;">
+          <div class="rounded-t-full rounded-b-xl overflow-hidden aspect-[4/5] bg-gradient-to-b from-[#9A5B09] via-[#6B3E06] to-[#3B2103] relative flex flex-col items-center justify-center p-6 text-center">
+            <svg class="w-28 h-28 text-marigold-300 mb-4 group-hover:scale-105 transition-transform duration-500" viewBox="0 0 120 120" fill="none">
+              <circle cx="60" cy="60" r="42" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M60 22 C72 42, 98 48, 98 60 C98 72, 72 78, 60 98 C48 78, 22 72, 22 60 C22 48, 48 42, 60 22 Z" stroke="currentColor" stroke-width="1.3" fill="rgba(251,191,36,0.16)"/>
+              <circle cx="60" cy="60" r="10" fill="#FDE68A"/>
+            </svg>
+            <h3 class="font-royal text-base text-marigold-200 tracking-wider">Mehndi Hues</h3>
+            <p class="font-serifLuxury italic text-sm text-marigold-100/80 mt-1">Marigolds &amp; Henna Art</p>
+          </div>
+        </div>
+
+        <!-- Vignette 3 -->
+        <div class="reveal-up group rounded-t-full rounded-b-2xl p-3 bg-white border border-champagne-400/60 shadow-gold-card hover:-translate-y-1.5 transition-all duration-300" style="transition-delay: 160ms;">
+          <div class="rounded-t-full rounded-b-xl overflow-hidden aspect-[4/5] bg-gradient-to-b from-emeraldRoyal-800 to-emeraldRoyal-950 relative flex flex-col items-center justify-center p-6 text-center">
+            <svg class="w-28 h-28 text-champagne-300 mb-4 group-hover:scale-105 transition-transform duration-500" viewBox="0 0 120 120" fill="none">
+              <path d="M24 96 V54 C24 34, 48 26, 60 16 C72 26, 96 34, 96 54 V96 Z" stroke="currentColor" stroke-width="1.5" fill="rgba(212,175,55,0.12)"/>
+              <path d="M40 96 V60 C40 46, 52 40, 60 34 C68 40, 80 46, 80 60 V96" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="60" cy="62" r="7" fill="#F3E5AB"/>
+            </svg>
+            <h3 class="font-royal text-base text-champagne-200 tracking-wider">Mughal Jharokha</h3>
+            <p class="font-serifLuxury italic text-sm text-champagne-100/75 mt-1">Shahdin Palace Splendor</p>
+          </div>
+        </div>
+
+        <!-- Vignette 4 -->
+        <div class="reveal-up group rounded-t-full rounded-b-2xl p-3 bg-white border border-champagne-400/60 shadow-gold-card hover:-translate-y-1.5 transition-all duration-300" style="transition-delay: 240ms;">
+          <div class="rounded-t-full rounded-b-xl overflow-hidden aspect-[4/5] bg-gradient-to-b from-[#4C121D] via-[#320A12] to-[#1D050A] relative flex flex-col items-center justify-center p-6 text-center">
+            <svg class="w-28 h-28 text-champagne-300 mb-4 group-hover:scale-105 transition-transform duration-500" viewBox="0 0 120 120" fill="none">
+              <path d="M60 25 C75 25, 92 40, 92 60 C92 80, 75 95, 60 95 C45 95, 28 80, 28 60 C28 40, 45 25, 60 25 Z" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M45 60 L60 42 L75 60 L60 78 Z" stroke="currentColor" stroke-width="1.4" fill="rgba(243,229,171,0.18)"/>
+              <circle cx="60" cy="60" r="5" fill="#F3E5AB"/>
+            </svg>
+            <h3 class="font-royal text-base text-champagne-200 tracking-wider">Royal Barat</h3>
+            <p class="font-serifLuxury italic text-sm text-champagne-100/75 mt-1">A Lifetime of Togetherness</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. ROYAL RSVP & BLESSINGS SECTION                                     -->
+  <!-- ===================================================================== -->
+  <section id="rsvp" class="py-20 sm:py-28 px-4 bg-islamic-emerald text-ivoryPaper relative overflow-hidden">
+    <div class="max-w-2xl mx-auto relative z-10 reveal-up">
+      <div class="rounded-3xl bg-emeraldRoyal-950/90 border-2 border-champagne-400/75 p-7 sm:p-12 shadow-royal-deep backdrop-blur-md">
+        <div class="text-center mb-8">
+          <p class="text-xs uppercase tracking-[0.3em] text-champagne-300 font-semibold mb-2">
+            Kindly Respond
+          </p>
+          <h2 class="font-royal text-3xl sm:text-4xl text-gold-foil font-bold mb-2">
+            Royal RSVP
+          </h2>
+          <p class="font-serifLuxury italic text-lg text-champagne-100/80">
+            Please confirm your presence so we may welcome you with royal hospitality.
+          </p>
+        </div>
+
+        <!-- RSVP Form -->
+        <form id="rsvp-form" class="space-y-5">
+          <div>
+            <label for="guest-name" class="block text-xs uppercase tracking-[0.2em] text-champagne-300 mb-2">
+              Full Name *
+            </label>
+            <input
+              id="guest-name"
+              name="guestName"
+              type="text"
+              required
+              placeholder="e.g., Muhammad Usman & Family"
+              class="w-full px-4 py-3.5 rounded-xl bg-emeraldRoyal-900/80 border border-champagne-400/45 text-ivoryPaper placeholder-champagne-200/40 focus:outline-none focus:border-champagne-300 transition-colors"
+            />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="guest-attendance" class="block text-xs uppercase tracking-[0.2em] text-champagne-300 mb-2">
+                Will You Attend?
+              </label>
+              <select
+                id="guest-attendance"
+                name="attendance"
+                class="w-full px-4 py-3.5 rounded-xl bg-emeraldRoyal-900/80 border border-champagne-400/45 text-ivoryPaper focus:outline-none focus:border-champagne-300 transition-colors"
+              >
+                <option value="Joyfully Accepts">Joyfully Accepts (Insha'Allah)</option>
+                <option value="Regretfully Declines">Regretfully Declines</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="guest-count" class="block text-xs uppercase tracking-[0.2em] text-champagne-300 mb-2">
+                Number of Guests
+              </label>
+              <select
+                id="guest-count"
+                name="guestCount"
+                class="w-full px-4 py-3.5 rounded-xl bg-emeraldRoyal-900/80 border border-champagne-400/45 text-ivoryPaper focus:outline-none focus:border-champagne-300 transition-colors"
+              >
+                <option value="1 Guest">1 Guest</option>
+                <option value="2 Guests" selected>2 Guests</option>
+                <option value="3 Guests">3 Guests</option>
+                <option value="4 Guests">4 Guests</option>
+                <option value="Family (5+)">Family (5+ Guests)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="guest-events" class="block text-xs uppercase tracking-[0.2em] text-champagne-300 mb-2">
+              Ceremonies Attending
+            </label>
+            <select
+              id="guest-events"
+              name="events"
+              class="w-full px-4 py-3.5 rounded-xl bg-emeraldRoyal-900/80 border border-champagne-400/45 text-ivoryPaper focus:outline-none focus:border-champagne-300 transition-colors"
+            >
+              <option value="Both Mehndi & Barat">Both Mehndi (24 Dec) &amp; Barat (25 Dec)</option>
+              <option value="Mehndi Ceremony Only">Mehndi Ceremony Only (24 Dec)</option>
+              <option value="Barat Ceremony Only">Barat Ceremony Only (25 Dec)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="guest-dua" class="block text-xs uppercase tracking-[0.2em] text-champagne-300 mb-2">
+              Prayers &amp; Blessings for the Couple
+            </label>
+            <textarea
+              id="guest-dua"
+              name="dua"
+              rows="3"
+              placeholder="Write a warm Dua or congratulatory note for Hassan & D/O Salahudeen Ayubi..."
+              class="w-full px-4 py-3 rounded-xl bg-emeraldRoyal-900/80 border border-champagne-400/45 text-ivoryPaper placeholder-champagne-200/40 focus:outline-none focus:border-champagne-300 transition-colors"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-4 rounded-full bg-gradient-to-r from-champagne-500 via-champagne-300 to-champagne-500 text-emeraldRoyal-950 font-bold text-xs uppercase tracking-[0.24em] shadow-gold-glow hover:scale-[1.01] active:scale-99 transition-transform cursor-pointer"
+          >
+            Confirm Royal Attendance
+          </button>
+        </form>
+
+        <!-- Confirmation Pass (Shown after RSVP Submit) -->
+        <div id="rsvp-confirmation" class="hidden text-center py-6 space-y-5">
+          <div class="w-16 h-16 mx-auto rounded-full bg-champagne-400/20 border border-champagne-400 flex items-center justify-center text-champagne-300">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/>
+            </svg>
+          </div>
+          <h3 class="font-royal text-2xl text-gold-foil font-bold">JazakAllah Khair!</h3>
+          <p id="rsvp-summary-text" class="font-serifLuxury text-lg text-champagne-100/90 leading-relaxed"></p>
+          <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+            <button
+              id="rsvp-reset-btn"
+              type="button"
+              class="px-5 py-2.5 rounded-full border border-champagne-400/60 text-xs uppercase tracking-widest text-champagne-200 hover:bg-champagne-400/15 cursor-pointer"
+            >
+              Update Response
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. ROYAL FOOTER & WHATSAPP SHARE                                      -->
+  <!-- ===================================================================== -->
+  <footer class="bg-emeraldRoyal-950 text-champagne-100 border-t-2 border-champagne-400/60 pt-16 pb-12 px-4 text-center relative">
+    <div class="max-w-3xl mx-auto">
+      <!-- Ornate Mughal Floral Emblem -->
+      <svg class="w-16 h-16 mx-auto mb-6 text-champagne-400" viewBox="0 0 64 64" fill="none">
+        <path d="M32 6 L38 24 L56 32 L38 40 L32 58 L26 40 L8 32 L26 24 Z" stroke="currentColor" stroke-width="1.3" fill="rgba(212,175,55,0.1)"/>
+        <circle cx="32" cy="32" r="7" stroke="currentColor" stroke-width="1.3"/>
+      </svg>
+
+      <blockquote class="font-serifLuxury italic text-2xl sm:text-3xl text-champagne-200 leading-relaxed mb-6">
+        “Your presence will make our celebration even more special.”
+      </blockquote>
+
+      <div class="my-6">
+        <p class="text-xs uppercase tracking-[0.28em] text-champagne-300/80 mb-2">
+          With love and best wishes,
+        </p>
+        <p class="font-royal text-xl sm:text-2xl text-gold-foil font-bold tracking-wider">
+          The Family of Hassan
+        </p>
+      </div>
+
+      <!-- Share Invitation on WhatsApp CTA -->
+      <div class="my-8">
+        <a
+          id="footer-whatsapp-btn"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-[#1E8E5A] hover:bg-[#19784C] text-white border border-champagne-300/60 text-xs font-semibold uppercase tracking-[0.2em] shadow-lg transition-all hover:scale-105"
+        >
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.477 1.332 4.992L2 22l5.188-1.359a9.927 9.927 0 004.843 1.266h.004c5.515 0 9.969-4.453 9.969-9.969 0-2.664-1.037-5.168-2.922-7.053A9.905 9.905 0 0012.031 2zm5.822 14.273c-.246.691-1.434 1.32-1.984 1.402-.508.074-1.148.105-1.852-.117-.43-.137-.98-.32-1.688-.625-2.973-1.285-4.914-4.277-5.063-4.477-.148-.199-1.211-1.609-1.211-3.07 0-1.461.766-2.18 1.039-2.477.273-.297.594-.371.793-.371.199 0 .398.004.57.012.184.008.43-.07.672.512.246.594.84 2.051.914 2.199.074.148.125.32.023.52-.102.199-.152.32-.301.496-.148.176-.313.391-.445.523-.148.148-.305.309-.133.605.176.297.777 1.281 1.668 2.074 1.148 1.023 2.113 1.34 2.41 1.488.297.148.473.125.648-.074.176-.199.746-.867.945-1.164.199-.297.398-.246.672-.148.273.098 1.734.816 2.031.965.297.148.496.223.57.348.074.125.074.719-.172 1.41z"/>
+          </svg>
+          <span>Share Invitation on WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="h-[1px] w-40 mx-auto bg-gradient-to-r from-transparent via-champagne-400/50 to-transparent my-6"></div>
+
+      <p class="font-serifLuxury text-lg sm:text-xl text-champagne-200/90">
+        Looking forward to celebrating these beautiful moments with you.
+      </p>
+      <p class="mt-6 text-[11px] uppercase tracking-[0.25em] text-champagne-400/60">
+        Hassan &amp; D/O Salahudeen Ayubi • December 24–25, 2026
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE JAVASCRIPT: GATE, COUNTDOWN, PETALS, AUDIO & WHATSAPP     -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -------------------------------------------------------------------
+         1. ROYAL GATE / ENVELOPE ENTRANCE & WEB AUDIO INSTRUMENTAL MELODY
+      ------------------------------------------------------------------- */
+      const gateOverlay = document.getElementById('royal-gate-overlay');
+      const openBtn = document.getElementById('open-invitation-btn');
+      const musicToggleBtn = document.getElementById('music-toggle-btn');
+      const iconMusicOn = document.getElementById('icon-music-on');
+      const iconMusicOff = document.getElementById('icon-music-off');
+
+      let audioCtx = null;
+      let isMusicPlaying = false;
+      let melodyTimer = null;
+
+      // Gentle Raag Yaman / Ambient Santoor-style Pluck Synthesizer (Zero external files)
+      function startWeddingMelody() {
+        try {
+          if (!audioCtx) {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            audioCtx = new AudioContextClass();
+          }
+          if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+          }
+          if (isMusicPlaying) return;
+          isMusicPlaying = true;
+          updateMusicIcons();
+
+          // Raag Yaman / Kalyan pentatonic frequencies (in Hz) for serene royal wedding ambiance
+          const scaleNotes = [261.63, 293.66, 329.63, 369.99, 392.00, 440.00, 493.88, 523.25, 587.33];
+          let step = 0;
+          const pattern = [0, 2, 4, 6, 7, 6, 4, 2, 1, 3, 4, 7, 8, 7, 4, 2];
+
+          const playPluck = () => {
+            if (!isMusicPlaying || !audioCtx) return;
+            const now = audioCtx.currentTime;
+            const noteIdx = pattern[step % pattern.length];
+            const freq = scaleNotes[noteIdx];
+            step++;
+
+            // Primary warm harp/santoor oscillator
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+
+            // Subtle harmonic shimmer
+            const osc2 = audioCtx.createOscillator();
+            const gain2 = audioCtx.createGain();
+            osc2.type = 'triangle';
+            osc2.frequency.setValueAtTime(freq * 2, now);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(0.045, now + 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.4);
+
+            gain2.gain.setValueAtTime(0.0001, now);
+            gain2.gain.exponentialRampToValueAtTime(0.012, now + 0.05);
+            gain2.gain.exponentialRampToValueAtTime(0.0001, now + 1.5);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc2.connect(gain2);
+            gain2.connect(audioCtx.destination);
+
+            osc.start(now);
+            osc.stop(now + 2.5);
+            osc2.start(now);
+            osc2.stop(now + 1.6);
+          };
+
+          playPluck();
+          melodyTimer = setInterval(playPluck, 1150);
+        } catch (err) {
+          // Gracefully ignore if browser blocks audio
+          isMusicPlaying = false;
+          updateMusicIcons();
+        }
+      }
+
+      function stopWeddingMelody() {
+        isMusicPlaying = false;
+        if (melodyTimer) {
+          clearInterval(melodyTimer);
+          melodyTimer = null;
+        }
+        updateMusicIcons();
+      }
+
+      function updateMusicIcons() {
+        if (isMusicPlaying) {
+          iconMusicOn.classList.remove('hidden');
+          iconMusicOff.classList.add('hidden');
+        } else {
+          iconMusicOn.classList.add('hidden');
+          iconMusicOff.classList.remove('hidden');
+        }
+      }
+
+      if (openBtn && gateOverlay) {
+        openBtn.addEventListener('click', () => {
+          gateOverlay.classList.add('opened');
+          startWeddingMelody();
+        });
+      }
+
+      if (musicToggleBtn) {
+        musicToggleBtn.addEventListener('click', () => {
+          if (isMusicPlaying) {
+            stopWeddingMelody();
+          } else {
+            startWeddingMelody();
+          }
+        });
+      }
+
+      /* -------------------------------------------------------------------
+         2. LIVE ANIMATED COUNTDOWN TIMER (24 DECEMBER 2026, 8:00 PM PKT)
+      ------------------------------------------------------------------- */
+      // Target: December 24, 2026 at 20:00:00 PKT (+05:00)
+      const weddingTargetTime = new Date('2026-12-24T20:00:00+05:00').getTime();
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMinutes = document.getElementById('cd-minutes');
+      const elSeconds = document.getElementById('cd-seconds');
+      const elStatus = document.getElementById('countdown-status');
+
+      function padZero(num) {
+        return String(Math.max(0, num)).padStart(2, '0');
+      }
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = weddingTargetTime - now;
+
+        if (diff <= 0) {
+          if (elDays) elDays.textContent = '00';
+          if (elHours) elHours.textContent = '00';
+          if (elMinutes) elMinutes.textContent = '00';
+          if (elSeconds) elSeconds.textContent = '00';
+          if (elStatus) elStatus.textContent = 'Alhamdulillah! The Royal Wedding Celebrations Have Begun!';
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / 1000 / 60) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        if (elDays) elDays.textContent = padZero(days);
+        if (elHours) elHours.textContent = padZero(hours);
+        if (elMinutes) elMinutes.textContent = padZero(minutes);
+        if (elSeconds) elSeconds.textContent = padZero(seconds);
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      /* -------------------------------------------------------------------
+         3. FLOATING ROSE PETALS & GLOWING GOLD PARTICLES (HTML5 CANVAS)
+      ------------------------------------------------------------------- */
+      const canvas = document.getElementById('petal-canvas');
+      const ctx = canvas ? canvas.getContext('2d') : null;
+      let width = 0;
+      let height = 0;
+      let particles = [];
+
+      function resizeCanvas() {
+        if (!canvas) return;
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      }
+
+      function createParticles() {
+        const count = window.innerWidth < 640 ? 22 : 38;
+        particles = [];
+        for (let i = 0; i < count; i++) {
+          const isPetal = i % 3 === 0;
+          particles.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            size: isPetal ? (5 + Math.random() * 6) : (1.5 + Math.random() * 2.5),
+            speedY: 0.35 + Math.random() * 0.75,
+            speedX: (Math.random() - 0.5) * 0.6,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.025,
+            opacity: 0.35 + Math.random() * 0.45,
+            isPetal: isPetal,
+            color: isPetal
+              ? (Math.random() > 0.5 ? '#E11D48' : '#F59E0B')
+              : '#F3E5AB'
+          });
+        }
+      }
+
+      function animateParticles() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.y += p.speedY;
+          p.x += p.speedX + Math.sin(p.angle) * 0.35;
+          p.angle += p.spin;
+
+          if (p.y > height + 20) {
+            p.y = -20;
+            p.x = Math.random() * width;
+          }
+          if (p.x > width + 20) p.x = -20;
+          if (p.x < -20) p.x = width + 20;
+
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.angle);
+          ctx.globalAlpha = p.opacity;
+
+          if (p.isPetal) {
+            // Draw soft rose/marigold petal shape
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            ctx.moveTo(0, -p.size);
+            ctx.bezierCurveTo(p.size, -p.size, p.size, p.size, 0, p.size);
+            ctx.bezierCurveTo(-p.size, p.size, -p.size, -p.size, 0, -p.size);
+            ctx.fill();
+          } else {
+            // Draw glowing gold dust particle
+            ctx.fillStyle = p.color;
+            ctx.shadowBlur = 8;
+            ctx.shadowColor = '#D4AF37';
+            ctx.beginPath();
+            ctx.arc(0, 0, p.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        requestAnimationFrame(animateParticles);
+      }
+
+      window.addEventListener('resize', () => {
+        resizeCanvas();
+      });
+
+      /* -------------------------------------------------------------------
+         4. INTERACTIVE RSVP FORM HANDLING
+      ------------------------------------------------------------------- */
+      const rsvpForm = document.getElementById('rsvp-form');
+      const rsvpConfirmation = document.getElementById('rsvp-confirmation');
+      const rsvpSummaryText = document.getElementById('rsvp-summary-text');
+      const rsvpResetBtn = document.getElementById('rsvp-reset-btn');
+
+      if (rsvpForm && rsvpConfirmation && rsvpSummaryText) {
+        rsvpForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('guest-name').value.trim();
+          const attendance = document.getElementById('guest-attendance').value;
+          const count = document.getElementById('guest-count').value;
+          const events = document.getElementById('guest-events').value;
+
+          rsvpSummaryText.innerHTML = `Thank you, <strong class="text-champagne-300">${name}</strong>. Your RSVP (<span class="underline">${attendance}</span> — ${count}, ${events}) has been recorded with love by The Family of Hassan.`;
+          rsvpForm.classList.add('hidden');
+          rsvpConfirmation.classList.remove('hidden');
+        });
+      }
+
+      if (rsvpResetBtn && rsvpForm && rsvpConfirmation) {
+        rsvpResetBtn.addEventListener('click', () => {
+          rsvpConfirmation.classList.add('hidden');
+          rsvpForm.classList.remove('hidden');
+        });
+      }
+
+      /* -------------------------------------------------------------------
+         5. WHATSAPP ROYAL INVITATION SHARING LINKS
+      ------------------------------------------------------------------- */
+      const shareMessage = encodeURIComponent(
+        "✨ *Bismillah-ir-Rahman-ir-Raheem* ✨\n\n" +
+        "With the blessings of Allah Almighty, you are cordially invited to celebrate the royal wedding of:\n" +
+        "👑 *HASSAN & D/O SALAHUDEEN AYUBI* 👑\n\n" +
+        "🌿 *MEHNDI CEREMONY*\n" +
+        "📅 Date: 24 December 2026 | ⏰ 8:00 PM\n" +
+        "📍 Venue: Mansorabad Main Bazar, Street 11\n\n" +
+        "🕌 *BARAT CEREMONY*\n" +
+        "📅 Date: 25 December 2026 | ⏰ 8:00 PM\n" +
+        "📍 Venue: Shahdin Palace, Sumundri Road\n\n" +
+        "With love and best wishes,\n*The Family of Hassan*"
+      );
+
+      const whatsappUrl = `https://wa.me/?text=${shareMessage}`;
+      const floatingWa = document.getElementById('floating-whatsapp-btn');
+      const footerWa = document.getElementById('footer-whatsapp-btn');
+      if (floatingWa) floatingWa.href = whatsappUrl;
+      if (footerWa) footerWa.href = whatsappUrl;
+
+      /* -------------------------------------------------------------------
+         6. SCROLL REVEAL OBSERVER & WINDOW ONLOAD INITIALIZATION
+      ------------------------------------------------------------------- */
+      const revealElements = document.querySelectorAll('.reveal-up');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        revealElements.forEach((el) => observer.observe(el));
+      } else {
+        revealElements.forEach((el) => el.classList.add('visible'));
+      }
+
+      window.onload = function () {
+        resizeCanvas();
+        createParticles();
+        animateParticles();
+      };
+    })();
+  </script>
+</body>
+</html>
